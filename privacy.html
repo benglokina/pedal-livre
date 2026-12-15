@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pedal Livre: privacy policy</title>
+<style>
+body { font-family: system-ui, sans-serif; max-width: 46rem; margin: 2rem auto; padding: 0 1rem; line-height: 1.55; color: #1b2430; }
+h1 { color: #1e8449; } h2 { color: #239b56; margin-top: 1.8rem; }
+</style>
+</head>
+<body>
+<h1>Pedal Livre: privacy policy</h1>
+<p>Effective December 14, 2026. Made by Sergio and Matheus. <a href="privacidade.html">Português</a></p>
+
+<h2>Summary</h2>
+<p><strong>We do not collect any personal data.</strong> The app has no account, ads, usage analytics, crash
+reports or server of ours. Your rides, bikes and heart rate stay on your phone only. The internet is used only to
+download maps.</p>
+
+<h2>What stays on your phone</h2>
+<ul>
+<li>Recorded rides (GPX files with the track, time, speed, altitude and, if you connect one, heart rate).</li>
+<li>Your bikes, settings and downloaded map regions.</li>
+</ul>
+<p>This data is kept in the app's private storage. The app does not let Android copy it to the cloud automatically.
+Uninstalling the app or clearing its data deletes everything.</p>
+
+<h2>Maps (OpenFreeMap)</h2>
+<p>To draw the streets, the phone downloads the map pieces (tiles) for the area on screen directly from the free
+<strong>OpenFreeMap</strong> service over a secure connection (HTTPS). The request only says which map tile is
+needed, which reveals the approximate area you are looking at; your exact GPS position, your rides and your data are
+not sent. The app sends no identifier, account or cookie. This only happens when you open a map or download a
+region; the speedometer and recording work offline. Like any server, OpenFreeMap sees the internet address (IP) of
+the request. Map data © OpenStreetMap contributors, © OpenMapTiles.</p>
+
+<h2>Routing maps (BRouter)</h2>
+<p>Bike routes ("Go to…") are calculated on the phone, offline, by BRouter (open source, MIT license). It needs the
+routing map of the region (one file per 5° × 5° area, 8 to 52 MB in southeastern Brazil). The app downloads that file
+<strong>only when you tap "Download"</strong>, after showing its size, directly from <strong>brouter.de</strong>
+(the BRouter project's server) over HTTPS. The request only names the area (for example W50_S25), which reveals the
+approximate region; your destination, position and rides are not sent. Once downloaded, routing works offline.
+Data © OpenStreetMap contributors.</p>
+
+<h2>Searching for a destination</h2>
+<p>In "Go to…" you can search for the destination by name or address. Only when you tap "Search", the text you typed
+and your position <strong>rounded (about 1 km)</strong>, to prefer nearby results, are sent over HTTPS to
+<strong>Photon</strong> (photon.komoot.io, by komoot) or, if it does not answer, to <strong>Nominatim</strong>
+(nominatim.openstreetmap.org, by the OpenStreetMap Foundation). No identifier of yours is sent. Your recent
+destinations stay only on this phone. Data © OpenStreetMap contributors (ODbL).</p>
+
+<h2>Copies you make</h2>
+<p>When you export a ride (GPX), the file goes wherever <em>you</em> choose (Strava, Garmin, your cloud, an email).
+We receive nothing. Importing a GPX only reads the file you pick.</p>
+
+<h2>Permissions</h2>
+<ul>
+<li><strong>Location (GPS)</strong>: to measure speed and distance and record the track, while the app is open or
+during a ride you started (with an ongoing notification). Your position never leaves the phone.</li>
+<li><strong>Nearby devices (Bluetooth)</strong>: only if you pick a chest strap or watch, to receive heart rate
+directly from it. Declared as not used for location.</li>
+<li><strong>Display over other apps</strong>: only if you turn on the floating window, to show your speed over
+another map app.</li>
+<li><strong>Notifications</strong>: for the ongoing ride notification.</li>
+<li><strong>Internet</strong>: only for maps and routing maps (above).</li>
+</ul>
+
+<h2>Children</h2>
+<p>The app is not designed for children under 13 and collects no data from anyone.</p>
+
+<h2>Contact</h2>
+<p>Questions: <a href="mailto:sms.spina@gmail.com">sms.spina@gmail.com</a></p>
+</body>
+</html>

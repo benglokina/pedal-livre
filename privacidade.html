@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pedal Livre: política de privacidade</title>
+<style>
+body { font-family: system-ui, sans-serif; max-width: 46rem; margin: 2rem auto; padding: 0 1rem; line-height: 1.55; color: #1b2430; }
+h1 { color: #1e8449; } h2 { color: #239b56; margin-top: 1.8rem; }
+</style>
+</head>
+<body>
+<h1>Pedal Livre: política de privacidade</h1>
+<p>Vigente desde 14/12/2026. Feito por Sergio e Matheus. <a href="privacy.html">English</a></p>
+
+<h2>Resumo</h2>
+<p><strong>Não coletamos nenhum dado pessoal.</strong> O app não tem conta, anúncio, análise de uso, relatório de
+erros nem servidor nosso. Seus pedais, bicicletas e batimentos ficam só no seu celular. A internet é usada só para
+baixar os mapas.</p>
+
+<h2>O que fica no seu celular</h2>
+<ul>
+<li>Os pedais gravados (arquivos GPX com o trajeto, horário, velocidade, altitude e, se você conectar, o batimento).</li>
+<li>As bicicletas cadastradas, os ajustes e as regiões de mapa baixadas.</li>
+</ul>
+<p>Esses dados ficam no armazenamento interno do app, que só ele lê. O app não deixa o Android copiar esses dados
+para a nuvem automaticamente. Desinstalar o app ou limpar os dados dele apaga tudo.</p>
+
+<h2>Mapas (OpenFreeMap)</h2>
+<p>Para desenhar as ruas, o celular baixa as partes do mapa (células) da área que aparece na tela, direto do serviço
+gratuito <strong>OpenFreeMap</strong>, por conexão segura (HTTPS). O pedido diz só qual célula do mapa é preciso,
+o que mostra a região aproximada que você está olhando; sua posição exata do GPS, seus pedais e seus dados não são
+enviados. O app não manda identificador, conta nem cookie. Isso só acontece quando você abre um mapa ou baixa uma
+região; o velocímetro e a gravação funcionam sem internet. O OpenFreeMap, como qualquer servidor, vê o endereço de
+internet (IP) do pedido. Dados do mapa © colaboradores do OpenStreetMap, © OpenMapTiles.</p>
+
+<h2>Mapas de rotas (BRouter)</h2>
+<p>O cálculo da rota de bicicleta ("Ir para…") é feito dentro do celular, sem internet, pelo BRouter (código aberto,
+licença MIT). Para isso ele precisa do mapa de rotas da região (um arquivo por área de 5° × 5°, de 8 a 52 MB no
+Sudeste). O app só baixa esse arquivo <strong>quando você toca em "Baixar"</strong>, depois de mostrar o tamanho,
+direto de <strong>brouter.de</strong> (o servidor do projeto BRouter), por HTTPS. O pedido diz só o nome da área
+(por exemplo W50_S25), que mostra a região aproximada; o destino, a sua posição e os seus pedais não são enviados.
+Depois de baixado, calcular rotas não usa internet. Dados © colaboradores do OpenStreetMap.</p>
+
+<h2>Pesquisar o destino</h2>
+<p>No "Ir para…" você pode pesquisar o destino por nome ou endereço. Só quando você toca em "Buscar", o texto
+digitado e a sua posição <strong>arredondada (cerca de 1 km)</strong>, para dar preferência ao que está perto, vão
+por HTTPS ao <strong>Photon</strong> (photon.komoot.io, da komoot) ou, se ele não responder, ao
+<strong>Nominatim</strong> (nominatim.openstreetmap.org, da OpenStreetMap Foundation). Nenhum identificador seu é
+enviado. Os últimos destinos escolhidos ficam só neste celular. Dados © colaboradores do OpenStreetMap (ODbL).</p>
+
+<h2>Cópias que você faz</h2>
+<p>Quando você exporta um pedal (GPX), o arquivo vai para o lugar que <em>você</em> escolher (Strava, Garmin, sua
+nuvem, um e-mail). Nós não recebemos nada. Importar um GPX só lê o arquivo que você escolher.</p>
+
+<h2>Permissões</h2>
+<ul>
+<li><strong>Localização (GPS)</strong>: para medir velocidade e distância e gravar o trajeto, com o app aberto ou
+durante um pedal que você iniciou (com notificação fixa). A posição não sai do celular.</li>
+<li><strong>Dispositivos por perto (Bluetooth)</strong>: só se você escolher uma cinta cardíaca ou relógio, para
+receber o batimento direto do aparelho. Declarada sem uso para localização.</li>
+<li><strong>Exibir sobre outros apps</strong>: só se você ligar a janela flutuante, para mostrar a velocidade por
+cima de outro app de mapa.</li>
+<li><strong>Notificações</strong>: para a notificação do pedal em andamento.</li>
+<li><strong>Internet</strong>: só para os mapas e os mapas de rotas (acima).</li>
+</ul>
+
+<h2>Crianças</h2>
+<p>O app não é feito para crianças menores de 13 anos e não coleta dados de ninguém.</p>
+
+<h2>Contato</h2>
+<p>Dúvidas: <a href="mailto:sms.spina@gmail.com">sms.spina@gmail.com</a></p>
+</body>
+</html>
